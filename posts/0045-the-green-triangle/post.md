@@ -1,0 +1,15 @@
+KHUSH RAHO WITH SANGEETA
+
+A large majority of the Christmas greeting cards in circulation carry a tree, that conical, triangular shape, sometimes as a picture and sometimes as just a few abstract lines, and this made me think about how and when the tree came to be a visual metaphor for Christmas.
+The evergreen stayed green through the harshest winter, so it was already a sign of life. In medieval Germany, an evergreen hung with apples stood for the Garden of Eden in plays performed on 24 December. In time the tree moved into homes, and when an 1848 illustration showed Queen Victoria and Prince Albert with their children around a decorated tree, the custom travelled far beyond Germany and England.
+Plants, trees and Mother Nature in her different forms are part of many of our festivals. When we lived in North America, we brought a Christmas tree home, to honour the tradition followed by so many of our neighbours and to fulfil the excitement of our young child, who had seen Christmas trees in so many movies and books. Finally we had one in our own home that she could decorate and enjoy, an experience she had only seen from afar.
+After we moved to South India, at the time of Dussehra, our landlord brought a branch from a mango tree to create a toran for the special puja. We strung the leaves and hung them over the doorway of the meditation room and the entrance to the house.
+When we lived in Malaysia, we brought home a mini mandarin tree laden with tiny oranges.
+It seems that in many cultures, in Japan and in Vietnam too, and I am sure there are others, nature and her bounty are invoked, honoured, loved and joyfully celebrated at festivals. The obvious reason is that nature's bounty is the best metaphor for abundance and growth.
+Apart from the metaphor, by bringing in these trees we are also imbuing our space with the energy that these plants emanate. As I have talked about before, bamboo, sacred tulsi, mango leaves, mini oranges and pine each carry their own protective energy, which becomes part of our space and the air we breathe.
+Science has begun to look at some of this. Trees release aromatic compounds called phytoncides, and in a small study, vaporised hinoki cypress oil increased the activity of natural killer cells, which are part of our immune defence. The joyful smell of oranges is another example, and orange aroma has been found to reduce anxiety and improve mood in a dental office. Citrusy aromas in general are mood lifters.
+So when we decorate a tree or string a toran, we are doing more than making the house look festive. We are of nature, and in bringing these leaves, fruits and branches close to us, we are simply acknowledging that connection.
+This week's tip
+Yummy oranges are in season right now, so I add a two-inch piece of peel to hot water or my green tea. Some peels are sitting in the sun, to be ground up for my besan skin scrub!
+Until next time — Khush Raho! Stay happy, stay healthy. 
+Sangeeta Bhalla is an Energy Healer, Instructor, Therapeutic Aromatherapist.

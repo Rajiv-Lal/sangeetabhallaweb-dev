@@ -1,0 +1,16 @@
+Khush Raho with Sangeeta
+Stay Happy. Stay Healthy.
+
+We were in Rishikesh for our annual spiritual retreat. On the ghats, we tested the plastic containers of a couple of vendors before being satisfied that they were leak proof and would safely carry the Gangajal to our destinations, after being jostled in check-in baggage on flights from Dehradun. From the holy towns on the river Ganga, such as Rishikesh and Haridwar, people carry water from Mother Ganga home with them. 
+There are streams of thought that water holds memory. Spiritual leaders, Indigenous wisdom keepers, and contemplative traditions often describe water as a living, receptive element that holds "memory," meaning that it records and reflects surrounding energy, intention, sound vibrations. Many native North American indigenous views, regard water as a living relative with agency and ancestral memory. Ceremonies such as the Haudenosaunee Thanksgiving Address, which gives thanks to the waters, honour water's role in sustaining life and connecting ecosystems. The Yamuna, the Godavari, the sacred Zamzam well near Mecca, and the Jordan River are all revered as carriers of spiritual energy and blessings. 
+In Christian theology and church tradition, water is deeply sacred as a sacramental medium: a physical element set apart by prayer and the Holy Spirit to carry divine grace, cleansing, and spiritual covenant, like Baptism. 
+In Islam, water (al-Ma') is revered as a primary sign of God's mercy, the origin of all life, and an essential medium for spiritual and physical purification. Islamic traditions strongly emphasise sacred water, prayer-infused water (ruqyah), and mindful gratitude when drinking. Cleanliness is considered half of faith in Islam, and water is the primary instrument for entering a state of spiritual readiness before worship.
+In mythology, Ganga's origin is a sacred river descending from the heavens via Shiva’s crown and hair. The scientific picture adds its own wonder. Life as we know it depends on water, and many scientists believe the first living things arose in the oceans of early Earth. Modern science suggests that much of Earth's water arrived from space, carried by asteroids and comets in the early days of our solar system.
+Masaru Emoto’s experiments on words and ice crystals, as a metaphor or bridge between intention and water, show fascinating and beautiful visual forms. (Subsequent experiments have not been able to replicate Emoto's findings. Mainstream chemistry does not validate "water memory" in the literal, long-term informational sense.)
+Common among global wisdom traditions are practices such as blessing water, chanting, and use for purification. This ancient wisdom and it’s traditions guide me to some simple daily practices to enhance the healing properties of water:
+•	Letting water sit for a while before drinking straight from the filter or tap.
+•	Storing it where it can catch the sun, and blessing it with some divine words.
+•	In the morning, adding one of these to the jug from which the family drinks: a sprig of Tulsi or Rosemary, a star anise, organic rose petals, or a pinch of sea salt.
+I find that the taste, and the water's ability to quench thirst, also increase. My "mostly water" body thanks me!
+Until next time, 
+Khush Raho! Stay happy, stay healthy.
