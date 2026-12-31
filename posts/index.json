@@ -2,24 +2,6 @@
  "nextId": 48,
  "posts": [
   {
-   "id": 47,
-   "title": "test",
-   "excerpt": "Subject: Leap 300 - Head of Growth Hiring\nNamaste Karan,\nThe work that Leap 300 is doing is quite extraordinary. It would be a privilege to support it.\nThe simp...",
-   "tags": [],
-   "created_at": "2026-12-31T07:20:38.256Z",
-   "folder": "0047-test",
-   "image": "photo.jpg"
-  },
-  {
-   "id": 46,
-   "title": "test",
-   "excerpt": "Economic Improvement of People with Disabilities in Rural India\nRajiv Lal · December 2026\nThe issue\nIndia has 2.68 crore Divyang, and 69% live in rural India. L...",
-   "tags": [],
-   "created_at": "2026-12-31T07:18:55.289Z",
-   "folder": "0046-test",
-   "image": "photo.jpg"
-  },
-  {
    "id": 45,
    "title": "The Green Triangle",
    "excerpt": "KHUSH RAHO WITH SANGEETA A large majority of the Christmas greeting cards in circulation carry a tree, that conical, triangular shape, sometimes as a picture an...",
