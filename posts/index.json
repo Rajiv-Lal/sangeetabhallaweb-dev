@@ -1,6 +1,15 @@
 {
- "nextId": 46,
+ "nextId": 47,
  "posts": [
+  {
+   "id": 46,
+   "title": "test",
+   "excerpt": "Economic Improvement of People with Disabilities in Rural India\nRajiv Lal · December 2026\nThe issue\nIndia has 2.68 crore Divyang, and 69% live in rural India. L...",
+   "tags": [],
+   "created_at": "2026-12-31T07:18:55.289Z",
+   "folder": "0046-test",
+   "image": "photo.jpg"
+  },
   {
    "id": 45,
    "title": "The Green Triangle",
